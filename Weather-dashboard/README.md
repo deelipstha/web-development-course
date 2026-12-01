@@ -16,7 +16,7 @@ Weather & Forecast Dashboard is a single-page web application for checking real-
 - **Saved Favorite Cities (`localStorage`):** Save and reload favorite cities across browser sessions.
 
 ### Wireframe / Sketch
-![Application Wireframe](./wireframe.jpeg)
+![Application Wireframe](./wireframe.png)
 
 ---
 
@@ -33,13 +33,13 @@ Weather & Forecast Dashboard is a single-page web application for checking real-
 ---
 
 ## Technologies
-- **HTML** – semantic page structure, search form, cards, map container, and chart canvas
-- **CSS** – responsive card layout, visual hierarchy, and explicit sizing for the map and chart containers
-- **JavaScript** – asynchronous data fetching (`async/await`), event handling, DOM manipulation, and state management
-- **Axios** – HTTP client used to query the Open-Meteo Geocoding and Forecast REST APIs
-- **Chart.js** – renders the 7-day maximum and minimum temperature line chart on an HTML `<canvas>`
-- **Leaflet** – renders the interactive map and updates the city marker dynamically
-- **`localStorage`** – stores and restores the user's saved favorite cities in the browser
+- **HTML** â€“ semantic page structure, search form, cards, map container, and chart canvas
+- **CSS** â€“ responsive card layout, visual hierarchy, and explicit sizing for the map and chart containers
+- **JavaScript** â€“ asynchronous data fetching (`async/await`), event handling, DOM manipulation, and state management
+- **Axios** â€“ HTTP client used to query the Open-Meteo Geocoding and Forecast REST APIs
+- **Chart.js** â€“ renders the 7-day maximum and minimum temperature line chart on an HTML `<canvas>`
+- **Leaflet** â€“ renders the interactive map and updates the city marker dynamically
+- **`localStorage`** â€“ stores and restores the user's saved favorite cities in the browser
 
 ---
 
