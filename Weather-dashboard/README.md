@@ -16,7 +16,7 @@ Weather & Forecast Dashboard is a single-page web application for checking real-
 - **Saved Favorite Cities (`localStorage`):** Save and reload favorite cities across browser sessions.
 
 ### Wireframe / Sketch
-![Application Wireframe](./wireframe.png)
+![Application Wireframe](./Wireframe.png)
 
 ---
 
