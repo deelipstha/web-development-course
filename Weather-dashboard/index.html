@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather &amp; Forecast Dashboard</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Weather &amp; Forecast Dashboard</h1>
+            <p>Search any city to view current weather, a 7-day forecast chart, and an interactive map.</p>
+        </header>
+
+        <!-- Search Form -->
+        <form id="search-form" class="search-bar">
+            <input type="text"
+                   id="city-input"
+                   placeholder="Enter city name (e.g., Jyvaskyla, Helsinki, Tokyo)..."
+                   required />
+            <button type="submit">Search</button>
+        </form>
+
+        <!-- Saved Favorite Cities -->
+        <div class="favorites-section">
+            <span>Saved Cities:</span>
+            <div id="favorites-list" class="favorites-list"></div>
+        </div>
+
+        <!-- Error / Status Message -->
+        <p id="status-message" class="status-message"></p>
+
+        <!-- Main Dashboard Grid -->
+        <main id="dashboard" class="dashboard hidden">
+            <!-- Current Weather Card -->
+            <section class="card current-weather">
+                <div class="weather-header">
+                    <div>
+                        <h2 id="city-name">City Name</h2>
+                        <p id="weather-desc">Condition</p>
+                    </div>
+                    <button id="save-city-btn" class="secondary-btn" type="button">
+                        + Save City
+                    </button>
+                </div>
+                <div class="weather-stats">
+                    <div class="stat">
+                        <span class="stat-label">Temperature</span>
+                        <span id="temp-value" class="stat-value">-- &deg;C</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Wind Speed</span>
+                        <span id="wind-value" class="stat-value">-- km/h</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Coordinates</span>
+                        <span id="coords-value" class="stat-value">--</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Interactive Map Card (Leaflet) -->
+            <section class="card map-card">
+                <h3>Location Map</h3>
+                <div id="map"></div>
+            </section>
+
+            <!-- 7-Day Forecast Chart Card (Chart.js) -->
+            <section class="card chart-card">
+                <h3>7-Day Max &amp; Min Temperature (&deg;C)</h3>
+                <canvas id="forecast-chart"></canvas>
+            </section>
+        </main>
+    </div>
+
+    <!-- External JavaScript Libraries via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Application Script -->
+    <script src="app.js"></script>
+</body>
+</html>
